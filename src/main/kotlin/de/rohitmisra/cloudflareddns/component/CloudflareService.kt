@@ -47,6 +47,7 @@ class CloudflareService(
 
         val existingDnsRecords = getDnsRecords(email, auth, zoneInfo.id)
         existingDnsRecords
+            .filter { it.type == "A" }
             .filter { it.content != ipv4Address }
             .forEach {
                 log.info("Updating DNS record for hostname: ${it.name}")

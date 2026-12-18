@@ -24,7 +24,6 @@ dependencies {
     implementation(kotlin("script-runtime"))
 	implementation("com.squareup.okhttp:okhttp:2.7.5")
 	implementation ("com.fasterxml.jackson.module:jackson-module-kotlin:2.12.3")
-	implementation("se.transmode.gradle:gradle-docker:1.2")
 }
 
 tasks.withType<KotlinCompile> {

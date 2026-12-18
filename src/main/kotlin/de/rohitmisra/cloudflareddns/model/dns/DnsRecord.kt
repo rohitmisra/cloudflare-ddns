@@ -8,8 +8,8 @@ data class DnsRecord(
     val id: String,
     val name: String,
     val type: String,
-    val zone_id: String,
-    val zone_name: String
+    val zone_id: String? = null,
+    val zone_name: String? = null
 )
 
 @JsonIgnoreProperties(ignoreUnknown = true)
